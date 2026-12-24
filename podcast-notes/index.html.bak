@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="generator" content="pinewood-webdev">
+<title>Episode Notes — show notes for B2B podcasts, in 48 hours</title>
+<meta name="description" content="Show notes, chapter timestamps, a newsletter blurb and 5 social posts for every episode, within 48 hours. $149/mo for up to 4 episodes, founding price $99/mo. Free sample first.">
+<meta property="og:title" content="Episode Notes — your episode, written up and ready to post">
+<meta property="og:description" content="Show notes, chapters, newsletter blurb and social posts within 48 hours. Free sample before you pay.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<style>
+:root{--g:#1D2D23;--c:#FAF8F0;--a:#2DD4BF;--x:#0F766E;--m:#4a5a50;--t:#E6F4F1}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--c);color:var(--g);line-height:1.55;font-size:17px}
+a{color:inherit}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.15;margin:0 0 14px}
+h1{font-size:clamp(32px,6vw,54px);letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.01em}
+h3{font-size:19px}
+p{margin:0 0 14px}
+.btn{display:inline-block;background:var(--a);color:var(--g);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:10px;font-size:17px}
+.btn:hover{filter:brightness(1.07)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--x);outline-offset:3px}
+.hero :focus-visible,.pricecard :focus-visible,footer :focus-visible{outline-color:var(--a)}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;color:var(--x);margin-bottom:10px}
+header.hero{background:var(--g);color:var(--c);padding:22px 0 72px}
+.hero nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px;font-weight:700}
+.hero nav img{display:block;height:53px;width:auto}
+.hero nav span{opacity:.75;font-weight:400;font-size:14px}
+.hero .kicker{color:var(--a)}
+.hero p.lead{font-size:20px;max-width:640px;opacity:.92}
+.price-line{margin:22px 0 26px;font-size:18px}
+.price-line s{opacity:.6}
+.price-line b{color:var(--a);font-size:26px}
+.small{font-size:14px;opacity:.8}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid #e6e2d4;border-radius:14px;padding:22px}
+.card h3{margin-bottom:8px}
+.problem{max-width:720px}
+.problem p{font-size:19px}
+.alt{background:var(--t)}
+.sample{background:#fff;border-radius:14px;border:1px solid #e6e2d4;overflow:hidden;display:flex;flex-direction:column}
+.sample header{background:var(--g);color:var(--c);padding:16px 20px}
+.sample header .tag{display:inline-block;background:var(--a);color:var(--g);font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;margin-bottom:8px}
+.sample header h3{margin:0;font-size:17px}
+.score{float:right;font-weight:700;color:var(--a)}
+.sample .body{padding:16px 20px 20px}
+.sample h4{margin:10px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--m)}
+.sample ul{margin:0 0 6px;padding-left:20px}
+.sample li{margin:4px 0}
+.zz li::marker{content:"✓  ";color:#2a7a3e}
+.yy li::marker{content:"✗  ";color:#b3261e}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.steps .card::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--g);color:var(--a);font-weight:700;margin-bottom:12px}
+.pricecard{max-width:460px;margin:auto;background:var(--g);color:var(--c);border-radius:18px;padding:32px;text-align:center}
+.pricecard .big{font-size:52px;font-weight:800;color:var(--a);line-height:1}
+.pricecard ul{text-align:left;margin:22px 0;padding-left:22px}
+.pricecard li{margin:6px 0}
+details{background:#fff;border:1px solid #e6e2d4;border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0}
+footer{background:var(--g);color:var(--c);padding:36px 0;font-size:14px}
+footer a{color:var(--a)}
+footer p{margin:6px 0;opacity:.9}
+@media (max-width:600px){section{padding:48px 0}.hero nav{margin-bottom:36px}}
+.sample pre,.post{white-space:pre-wrap;font:inherit;background:#F6F3EA;border-left:4px solid var(--a);border-radius:8px;padding:12px 14px;margin:6px 0 10px;font-size:15px}
+.ch{list-style:none;padding:0!important}.ch li{display:flex;gap:12px}.ch time{font-variant-numeric:tabular-nums;font-weight:700;color:var(--x);min-width:44px}
+.samples{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="w">
+    <nav><img src="img/lockup-reverse.svg" alt="Episode Notes" width="166" height="53"></nav>
+    <div class="kicker">For independent B2B &amp; expert podcasters</div>
+    <h1>Your episode, written up and ready to post, within 48 hours.</h1>
+    <p class="lead">Show notes, chapter timestamps, a newsletter blurb and five social posts for every episode, so the work you put into recording keeps paying off after you hit publish.</p>
+    <p class="price-line"><s>$149/mo</s> <b>$99/mo</b> founding price for the first 3 shows · up to 4 episodes · cancel anytime</p>
+    <a class="btn" href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20I'm%20interested&amp;body=My%20podcast%20(link%20or%20RSS)%3A%20">Get a free sample for my latest episode</a>
+    <p class="small" style="margin-top:14px">We write the full pack for one episode before you pay anything.</p>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="w problem">
+    <div class="kicker">The problem</div>
+    <h2>Every episode leaves hours of writing behind.</h2>
+    <p>Notes, timestamps, a newsletter blurb, social posts: 2–4 hours of follow-up per episode. Solo hosts without a producer skip it, and the episode's search and promotion value goes to waste.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="w">
+    <div class="kicker">What you get, per episode</div>
+    <h2>One pack, ready to paste</h2>
+    <div class="grid">
+      <div class="card"><h3>SEO show notes</h3><p>Title options, a 150–250 word summary, key takeaways and the links mentioned.</p></div>
+      <div class="card"><h3>Chapter timestamps</h3><p>Clear chapter titles listeners can jump to.</p></div>
+      <div class="card"><h3>Newsletter blurb</h3><p>About 120 words, ready for your email list.</p></div>
+      <div class="card"><h3>5 social posts</h3><p>Two for LinkedIn, two for X/Threads, and one quote card line.</p></div>
+    </div>
+    <p style="margin-top:18px">Delivered as a Google Doc within 48 hours. One round of edits included.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="kicker">Real samples of our work</div>
+    <h2>Excerpts from packs we've written</h2>
+    <p>Written by us for real public episodes. Show, host and guest names are removed and some details are generalized; quotes from the episodes are left out.</p>
+    <div class="grid samples" style="margin-top:22px">
+      <article class="sample">
+        <header><span class="tag">Sample (details changed for privacy)</span><h3>A B2B marketing podcast · interview episode, ~1 hour</h3></header>
+        <div class="body">
+          <h4>Title options</h4>
+          <ul><li>Deals Don&rsquo;t Die, They Go Dark: Fixing Engagement Failure in B2B</li><li>Months Before the Deal: Why B2B Deals Die of Engagement Failure</li><li>Multithreading From Day One: Who to Engage, When, and How to Prove It Worked</li></ul>
+          <h4>Summary (excerpt)</h4>
+          <p>The host talks with the marketing chief of a B2B analytics company about research into how account journeys turn into won, and lost, deals. A big share of lost deal value came from "engagement failure": deals that go dark, stall in indecision or lack an executive sponsor. Unlike product gaps, that can be fixed in the short term&hellip;</p>
+          <h4>Chapters (excerpt)</h4>
+          <ul class="ch">
+            <li><time>00:11</time>Welcome and the research behind this episode</li>
+            <li><time>02:39</time>What "engagement failure" means and why it matters</li>
+            <li><time>08:46</time>Why multithreading has to start on day one</li>
+            <li><time>19:37</time>Early warning signs before an account goes dark</li>
+            <li><time>24:22</time>Proving pipeline contribution: "wouldn't they have bought anyway?"</li>
+            <li><time>33:21</time>Three layers: ICP fit, engagement signals and a credible "why now"</li>
+            <li><time>48:17</time>Ring-fencing marketing budget for in-flight deals</li>
+            <li><time>55:49</time>Listener questions: ad formats by seniority, organic vs. paid</li>
+          </ul>
+          <h4>Key takeaways (excerpt)</h4>
+          <ul><li><strong>Engagement failure is the fixable kind of loss.</strong> Product gaps take a long time to fix; engagement gaps don't.</li><li><strong>Start before the deal exists.</strong> Trackable engagement began months before deals were created.</li><li><strong>Prioritize in layers.</strong> ICP fit, then engagement signals, then a hypothesis for why they're engaging now.</li></ul>
+          <h4>X/Threads post</h4>
+          <div class="post">Prioritize accounts in three layers:
+1. ICP fit
+2. Engagement signals (marketing, sales, product, third-party)
+3. A credible "why now": a new marketing leader, a new product, a new geography
+Then write outreach that references the why now.</div>
+        </div>
+      </article>
+      <article class="sample">
+        <header><span class="tag">Sample (details changed for privacy)</span><h3>A podcast for executive coaches · solo episode</h3></header>
+        <div class="body">
+          <h4>Title options</h4>
+          <ul><li>It&rsquo;s Never Enough? A Tool for Coaches Who Always Feel Behind</li><li>Define Your Enough: Four Places Coaches Can Stop Giving Themselves Grief</li><li>Aim High, and Know Your Enough Number</li></ul>
+          <h4>Chapters</h4>
+          <ul><li>Welcome, and the one idea for today: defining what is enough</li><li>The "it's never enough" feeling, its upside and its cost</li><li>Area 1: Revenue (a big audacious goal and an "enough" number)</li><li>Area 2: Marketing inputs (what works, the "not now" basket, weekly volume)</li><li>Area 3: Program design (when to stop iterating)</li><li>Area 4: The end of the year (an official shutdown date)</li></ul>
+          <h4>Key takeaways (excerpt)</h4>
+          <ul><li><strong>It's an "and," not an "either/or."</strong> Keep a big revenue target, and also define an enough number that pays the bills and shows progress.</li><li><strong>Stop polishing the workshop.</strong> Endless iteration is about managing anxiety, not content. Set a limit and deliver.</li><li><strong>Set an official shutdown date.</strong> Decide when the year is enough, and take a real break.</li></ul>
+          <h4>Newsletter blurb</h4>
+          <div class="post"><strong>What is "enough" for you this year?</strong>
+If you've been ending your days feeling you should have done more, this week's episode is for you. I talk about one tool I want every coach to have: defining what is enough. I walk through four places to use it: your revenue (keep the big goal, and set an enough number too), your marketing inputs, your program design, and the end of the year itself. Listen now, then pick your official shutdown date for the year.</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="w">
+    <div class="kicker">How it works</div>
+    <h2>Record. Send. Post.</h2>
+    <div class="steps">
+      <div class="card"><h3>Send the episode</h3><p>Email us the link, or we pick new episodes up from your RSS feed.</p></div>
+      <div class="card"><h3>Get your pack in 48 hours</h3><p>Show notes, chapters, newsletter blurb and social posts in one Google Doc.</p></div>
+      <div class="card"><h3>Paste and publish</h3><p>Ask for one round of edits if anything's off. We never need your passwords.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="pricecard">
+      <div class="kicker" style="color:var(--a)">Founding price, first 3 shows</div>
+      <div class="big">$99<span style="font-size:20px;color:var(--c)">/mo</span></div>
+      <p style="margin-top:8px;opacity:.8">Regular price <s>$149/mo</s> · up to 4 episodes a month</p>
+      <ul><li>SEO show notes</li><li>Chapter timestamps</li><li>Newsletter blurb</li><li>5 social posts per episode</li><li>48-hour turnaround, one round of edits</li><li>No contract, cancel anytime</li></ul>
+      <a class="btn" href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20I'm%20interested&amp;body=My%20podcast%20(link%20or%20RSS)%3A%20">Start with a free sample</a><p class="small" style="margin-top:14px">Already sure? <a href="https://buy.stripe.com/5kQ3cv2w21q79077p197G07">Start at the regular $149/mo</a> · Founding price: <a href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20founding%20price">email us</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="w" style="max-width:760px">
+    <div class="kicker">FAQ</div>
+    <h2>Questions</h2>
+    <details><summary>Can I see the quality first?</summary><p>Yes. Send us your show and we'll write the full pack for your latest episode before you pay anything.</p></details>
+    <details><summary>How fast is it?</summary><p>Within 48 hours of getting the episode, as a Google Doc.</p></details>
+    <details><summary>What if I want changes?</summary><p>One round of edits is included with every episode.</p></details>
+    <details><summary>Do you need access to my podcast host or website?</summary><p>No. We never need your passwords. You paste and publish, or share a doc with us.</p></details>
+    <details><summary>Is there a contract?</summary><p>No. It's month to month, up to 4 episodes a month. Cancel any time by email.</p></details>
+    <details><summary>Who writes it?</summary><p>Pinewood Digital, a small business run by Taylor Houghtaling in Galloway, NJ. Notes are drafted with AI help and overseen by Taylor.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <p>Pinewood Digital, operated by Taylor Houghtaling · 313 S New York Rd, Galloway, NJ 08205 · <a href="mailto:localprofilecareco@gmail.com">localprofilecareco@gmail.com</a></p>
+    <p><a href="legal/terms.html">Terms</a> · <a href="legal/privacy.html">Privacy</a> · <a href="legal/refund.html">Refunds</a></p>
+  </div>
+<p style="margin-top:18px"><a href="../" aria-label="Pinewood Digital — all services"><img src="img/pinewood-wordmark-reverse.svg" alt="Pinewood Digital" height="20"></a> <a href="../" style="margin-left:8px">All services →</a></p></footer>
+</body>
+</html>
