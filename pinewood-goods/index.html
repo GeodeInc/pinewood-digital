@@ -1,40 +1,41 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pinewood Goods</title><style>
-:root{--a:#B4470F}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Inter,Helvetica,Arial,sans-serif;background:#f7f4ef;color:#1d1b19}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1080px;margin:auto}
-.logo{font-weight:800;font-size:20px}#cartbtn{background:#1d1b19;color:#fff;border:0;border-radius:99px;padding:10px 18px;font-weight:700;cursor:pointer}
-.hero{max-width:1080px;margin:auto;padding:20px 24px 8px}.hero h1{font-size:clamp(30px,5vw,52px);margin:0 0 8px;letter-spacing:-.02em}.hero p{color:#5b554e;margin:0}
-main{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));max-width:1080px;margin:auto;padding:24px}
-.card{background:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;border:1px solid #ece6dd}.card img{width:100%;border-radius:10px;margin-bottom:12px}
-.card h2{font-size:18px;margin:0 0 4px}.tag{color:#5b554e;margin:0}.price{font-size:22px;font-weight:800;margin:10px 0}ul{padding-left:18px;flex:1;color:#3a3530;font-size:14px}
-.add{background:var(--a);color:#fff;border:0;border-radius:10px;padding:12px;font-weight:700;cursor:pointer}
-#drawer{position:fixed;top:0;right:-420px;width:min(400px,100%);height:100%;background:#fff;box-shadow:-4px 0 24px #0003;transition:right .25s;padding:22px;display:flex;flex-direction:column;z-index:9}
-#drawer.open{right:0}.line{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee;gap:8px}
-.q button{width:28px;height:28px;border-radius:6px;border:1px solid #ccc;background:#fff;cursor:pointer}#lines{flex:1;overflow:auto}
-#checkout{background:var(--a);color:#fff;border:0;border-radius:10px;padding:14px;font-weight:800;font-size:16px;cursor:pointer}#checkout:disabled{opacity:.5;cursor:default}
-.note{font-size:13px;color:#6b645c;text-align:center}footer{text-align:center;font-size:13px;color:#6b645c;padding:30px}#paid{display:none;background:#e7f3ea;padding:12px;text-align:center}
-</style></head><body><div id="paid">Thanks — your order is in. A receipt is on its way to your email.</div>
-<header><div class="logo">Pinewood Goods</div><button id="cartbtn">Cart (<span id="count">0</span>)</button></header>
-<section class="hero"><h1>Cozy things for cold months.</h1><p>Real fixes for cold, dry winter homes. Free US shipping.</p></section>
-<main><article class="card"><h2>Under-Door Draft Stopper</h2><p class="tag">Stop the cold coming in under the door.</p>
-<div class="price">$19.99</div><ul><li>Slides under the door, moves with it</li><li>Blocks drafts, dust and noise</li><li>Cut to fit; no tools</li><li>Free US shipping</li></ul>
-<button class="add" data-id="door-draft-stopper">Add to cart</button></article><article class="card"><h2>Quiet Cool-Mist Humidifier</h2><p class="tag">Dry winter air? Fix it.</p>
-<div class="price">$39.99</div><ul><li>Adds moisture to dry heated air</li><li>Quiet, auto shut-off when empty</li><li>Bedroom or desk size</li><li>Free US shipping</li></ul>
-<button class="add" data-id="cool-mist-humidifier">Add to cart</button></article><article class="card"><h2>Heated Neck &amp; Shoulder Wrap</h2><p class="tag">Heat right where you carry the stress.</p>
-<div class="price">$49.99</div><ul><li>Drapes over neck and shoulders</li><li>Adjustable heat levels</li><li>Auto shut-off</li><li>Free US shipping</li></ul>
-<button class="add" data-id="neck-wrap">Add to cart</button></article><article class="card"><h2>Rechargeable Hand Warmers (2-pack)</h2><p class="tag">Warm hands, no disposables.</p>
-<div class="price">$32.99</div><ul><li>Two pocket-size warmers</li><li>USB-C rechargeable</li><li>Multiple heat levels</li><li>Free US shipping</li></ul>
-<button class="add" data-id="hand-warmer">Add to cart</button></article><article class="card"><h2>USB Heated Eye Mask</h2><p class="tag">Warm, dark, ten minutes of quiet.</p>
-<div class="price">$24.99</div><ul><li>Adjustable warm settings</li><li>Plugs into any USB port</li><li>Soft, washable cover</li><li>Free US shipping</li></ul>
-<button class="add" data-id="heated-eye-mask">Add to cart</button></article><article class="card"><h2>Reusable Pet Hair Roller</h2><p class="tag">Pet hair off the couch, no refills.</p>
-<div class="price">$19.99</div><ul><li>Reusable, no sticky sheets</li><li>Works on couches, beds and clothes</li><li>Empties in one click</li><li>Free US shipping</li></ul>
-<button class="add" data-id="pet-hair-roller">Add to cart</button></article></main>
-<aside id="drawer"><div style="display:flex;justify-content:space-between"><h2 style="margin:0">Your cart</h2><button id="close" style="border:0;background:none;font-size:22px;cursor:pointer">×</button></div>
+<meta name="generator" content="pinewood-webdev"><title>Pinewood Goods — winter home fixes, free US shipping</title><meta name="description" content="Real fixes for cold, dry winter homes. Free US shipping.">
+<meta property="og:title" content="Pinewood Goods — winter home fixes, free US shipping"><meta property="og:description" content="Real fixes for cold, dry winter homes. Free US shipping."><meta property="og:type" content="website"><link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<style>
+:root{--a:#8F2D4A}*{box-sizing:border-box}body{margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:#FAF8F0;color:#1D2D23}a{color:inherit}
+.w{max-width:1140px;margin:auto;padding:0 24px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #D9D4C4}header img{height:44px;display:block}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid #E0A100;outline-offset:3px}
+#cartbtn{background:none;border:2px solid #1D2D23;color:#1D2D23;border-radius:8px;padding:8px 16px;font-weight:700;white-space:nowrap}
+h1{font:500 clamp(50px,9vw,128px)/.94 ui-serif,"Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.04em;margin:64px 0 24px;max-width:9em;color:var(--a)}.lead{font-size:21px;max-width:30em;margin:0 0 56px}
+ul.shop{list-style:none;padding:0;margin:0 0 72px;border-top:2px solid #1D2D23}.shop li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) auto;gap:32px;align-items:center;padding:32px 0;border-bottom:1px solid #D9D4C4}.shop img{grid-column:1/-1;max-width:320px}
+h2{font:500 clamp(28px,3.6vw,46px)/1.05 ui-serif,"Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.02em;margin:0}h3{margin:0 0 4px;font-size:18px}.shop p{margin:0;color:#56665B}
+.buy{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.buy b{font-size:26px}.add,#checkout{background:var(--a);color:#fff;border:0;border-radius:8px;padding:12px 18px;font-weight:700;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-bottom:72px}.facts h3{border-top:2px solid #1D2D23;padding-top:14px}
+#drawer{position:fixed;top:0;right:0;width:min(400px,100%);height:100%;background:#fff;border-left:2px solid #1D2D23;transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;padding:22px;display:flex;flex-direction:column;z-index:9}
+#drawer.open{transform:none;visibility:visible}.line{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee;gap:8px}
+.q button{width:32px;height:32px;border-radius:6px;border:1px solid #999;background:#fff}#lines{flex:1;overflow:auto}#checkout:disabled{opacity:.5;cursor:default}
+.note{font-size:13px;color:#56665B;text-align:center}#err{color:#B3261E}footer{background:#1D2D23;color:#FAF8F0;font-size:14px;padding:44px 0}footer img{height:22px}#paid{display:none;background:#e7f3ea;padding:12px;text-align:center}
+@media(max-width:820px){h1{margin-top:40px}.shop li{grid-template-columns:1fr;gap:12px}.buy{flex-direction:row;justify-content:space-between;align-items:center}.facts{grid-template-columns:1fr;gap:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div id="paid" role="status">Thanks — your order is in. A receipt is on its way to your email.</div>
+<div class="w"><header><img src="img/lockup.svg" alt="Pinewood Goods"><button id="cartbtn">Cart (<span id="count">0</span>)</button></header></div>
+<main class="w"><h1>Cozy things for cold months.</h1><p class="lead">6 small fixes for the things that bother you about a house in winter. Free US shipping.</p>
+<ul class="shop"><li><h2>Cold air under the door</h2><div><h3>Under-Door Draft Stopper</h3><p>Slides under the door, moves with it. Blocks drafts, dust and noise. Cut to fit; no tools.</p></div>
+<div class="buy"><b>$19.99</b><button class="add" data-id="door-draft-stopper" aria-label="Add Under-Door Draft Stopper to cart">Add to cart</button></div></li><li><h2>Dry air and static</h2><div><h3>Quiet Cool-Mist Humidifier</h3><p>Adds moisture to dry heated air. Quiet, auto shut-off when empty. Bedroom or desk size.</p></div>
+<div class="buy"><b>$39.99</b><button class="add" data-id="cool-mist-humidifier" aria-label="Add Quiet Cool-Mist Humidifier to cart">Add to cart</button></div></li><li><h2>A stiff, chilly neck</h2><div><h3>Heated Neck &amp; Shoulder Wrap</h3><p>Drapes over neck and shoulders. Adjustable heat levels. Auto shut-off.</p></div>
+<div class="buy"><b>$49.99</b><button class="add" data-id="neck-wrap" aria-label="Add Heated Neck &amp; Shoulder Wrap to cart">Add to cart</button></div></li><li><h2>Freezing hands</h2><div><h3>Rechargeable Hand Warmers (2-pack)</h3><p>Two pocket-size warmers. USB-C rechargeable. Multiple heat levels.</p></div>
+<div class="buy"><b>$32.99</b><button class="add" data-id="hand-warmer" aria-label="Add Rechargeable Hand Warmers (2-pack) to cart">Add to cart</button></div></li><li><h2>Tired eyes at night</h2><div><h3>USB Heated Eye Mask</h3><p>Adjustable warm settings. Plugs into any USB port. Soft, washable cover.</p></div>
+<div class="buy"><b>$24.99</b><button class="add" data-id="heated-eye-mask" aria-label="Add USB Heated Eye Mask to cart">Add to cart</button></div></li><li><h2>Fur on the couch</h2><div><h3>Reusable Pet Hair Roller</h3><p>Reusable, no sticky sheets. Works on couches, beds and clothes. Empties in one click.</p></div>
+<div class="buy"><b>$19.99</b><button class="add" data-id="pet-hair-roller" aria-label="Add Reusable Pet Hair Roller to cart">Add to cart</button></div></li></ul>
+<div class="facts"><div><h3>Shipping</h3><p>Free, US addresses only. A third-party supplier ships your order and we don’t promise a delivery date. If it can’t ship within 30 days we email you, and you can wait or cancel for a full refund.</p></div>
+<div><h3>Returns</h3><p>30 days on unused items. Email us first for the address and any return shipping cost.</p></div>
+<div><h3>Damaged or lost</h3><p>Email <a href="mailto:localprofilecareco@gmail.com">localprofilecareco@gmail.com</a> and we replace it or refund you.</p></div></div></main>
+<aside id="drawer" aria-label="Your cart"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Your cart</h2><button id="close" aria-label="Close cart" style="border:0;background:none;font-size:28px">×</button></div>
 <div id="lines"></div><p><b>Total: <span id="total">$0.00</span></b> · Free US shipping</p>
-<button id="checkout" disabled>Checkout opening soon</button><p class="note">Secure checkout by Stripe</p></aside>
-<footer>Pinewood Goods · Galloway, NJ · <a href="../legal/terms.html">Terms</a> · <a href="../legal/privacy.html">Privacy</a> · <a href="../legal/refund.html">Returns</a></footer>
+<button id="checkout" >Checkout</button><p id="err" role="alert"></p><p class="note">Secure checkout by Stripe</p></aside>
+<footer><div class="w"><a href="../"><img src="img/pinewood-wordmark-reverse.svg" alt="Pinewood Digital"></a><p>Pinewood Goods · Pinewood Digital, operated by Taylor Houghtaling · Galloway, NJ · localprofilecareco@gmail.com</p><p><a href="legal/terms.html">Terms</a> · <a href="legal/privacy.html">Privacy</a> · <a href="legal/refund.html">Returns</a> · <a href="../">All services</a></p></div></footer>
 <script>
-const P={"door-draft-stopper": {"n": "Under-Door Draft Stopper", "p": 1999}, "cool-mist-humidifier": {"n": "Quiet Cool-Mist Humidifier", "p": 3999}, "neck-wrap": {"n": "Heated Neck & Shoulder Wrap", "p": 4999}, "hand-warmer": {"n": "Rechargeable Hand Warmers (2-pack)", "p": 3299}, "heated-eye-mask": {"n": "USB Heated Eye Mask", "p": 2499}, "pet-hair-roller": {"n": "Reusable Pet Hair Roller", "p": 1999}},API="";
+const P={"door-draft-stopper": {"n": "Under-Door Draft Stopper", "p": 1999}, "cool-mist-humidifier": {"n": "Quiet Cool-Mist Humidifier", "p": 3999}, "neck-wrap": {"n": "Heated Neck & Shoulder Wrap", "p": 4999}, "hand-warmer": {"n": "Rechargeable Hand Warmers (2-pack)", "p": 3299}, "heated-eye-mask": {"n": "USB Heated Eye Mask", "p": 2499}, "pet-hair-roller": {"n": "Reusable Pet Hair Roller", "p": 1999}},API="https://pinewood-checkout.localprofilecareco.workers.dev";
 let cart={};try{cart=JSON.parse(localStorage.cart||"{}")}catch(e){}
 const $=s=>document.querySelector(s),money=c=>"$"+(c/100).toFixed(2);
 function save(){try{localStorage.cart=JSON.stringify(cart)}catch(e){}render()}
@@ -46,6 +47,6 @@ if(b.dataset.i){cart[b.dataset.i]=Math.min(10,cart[b.dataset.i]+1);save()}if(b.d
 $("#cartbtn").onclick=()=>$("#drawer").classList.add("open");$("#close").onclick=()=>$("#drawer").classList.remove("open");
 $("#checkout").onclick=async()=>{if(!API||!Object.keys(cart).length)return;$("#checkout").disabled=true;$("#checkout").textContent="Opening checkout…";
 try{const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({cart})});const d=await r.json();if(d.url){location=d.url;return}throw 0}
-catch(e){alert("Checkout couldn't open. Please try again.");$("#checkout").disabled=false;$("#checkout").textContent="Checkout"}};
+catch(e){$("#err").textContent="Checkout couldn't open. Please try again.";$("#checkout").disabled=false;$("#checkout").textContent="Checkout"}};
 if(location.search.includes("paid=1")){cart={};save();$("#paid").style.display="block"}render();
 </script></body></html>
