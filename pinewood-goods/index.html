@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinewood Goods</title><style>
+:root{--a:#B4470F}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Inter,Helvetica,Arial,sans-serif;background:#f7f4ef;color:#1d1b19}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1080px;margin:auto}
+.logo{font-weight:800;font-size:20px}#cartbtn{background:#1d1b19;color:#fff;border:0;border-radius:99px;padding:10px 18px;font-weight:700;cursor:pointer}
+.hero{max-width:1080px;margin:auto;padding:20px 24px 8px}.hero h1{font-size:clamp(30px,5vw,52px);margin:0 0 8px;letter-spacing:-.02em}.hero p{color:#5b554e;margin:0}
+main{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));max-width:1080px;margin:auto;padding:24px}
+.card{background:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;border:1px solid #ece6dd}.card img{width:100%;border-radius:10px;margin-bottom:12px}
+.card h2{font-size:18px;margin:0 0 4px}.tag{color:#5b554e;margin:0}.price{font-size:22px;font-weight:800;margin:10px 0}ul{padding-left:18px;flex:1;color:#3a3530;font-size:14px}
+.add{background:var(--a);color:#fff;border:0;border-radius:10px;padding:12px;font-weight:700;cursor:pointer}
+#drawer{position:fixed;top:0;right:-420px;width:min(400px,100%);height:100%;background:#fff;box-shadow:-4px 0 24px #0003;transition:right .25s;padding:22px;display:flex;flex-direction:column;z-index:9}
+#drawer.open{right:0}.line{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee;gap:8px}
+.q button{width:28px;height:28px;border-radius:6px;border:1px solid #ccc;background:#fff;cursor:pointer}#lines{flex:1;overflow:auto}
+#checkout{background:var(--a);color:#fff;border:0;border-radius:10px;padding:14px;font-weight:800;font-size:16px;cursor:pointer}#checkout:disabled{opacity:.5;cursor:default}
+.note{font-size:13px;color:#6b645c;text-align:center}footer{text-align:center;font-size:13px;color:#6b645c;padding:30px}#paid{display:none;background:#e7f3ea;padding:12px;text-align:center}
+</style></head><body><div id="paid">Thanks — your order is in. A receipt is on its way to your email.</div>
+<header><div class="logo">Pinewood Goods</div><button id="cartbtn">Cart (<span id="count">0</span>)</button></header>
+<section class="hero"><h1>Cozy things for cold months.</h1><p>Real fixes for cold, dry winter homes. Free US shipping.</p></section>
+<main><article class="card"><h2>Under-Door Draft Stopper</h2><p class="tag">Stop the cold coming in under the door.</p>
+<div class="price">$19.99</div><ul><li>Slides under the door, moves with it</li><li>Blocks drafts, dust and noise</li><li>Cut to fit; no tools</li><li>Free US shipping</li></ul>
+<button class="add" data-id="door-draft-stopper">Add to cart</button></article><article class="card"><h2>Quiet Cool-Mist Humidifier</h2><p class="tag">Dry winter air? Fix it.</p>
+<div class="price">$39.99</div><ul><li>Adds moisture to dry heated air</li><li>Quiet, auto shut-off when empty</li><li>Bedroom or desk size</li><li>Free US shipping</li></ul>
+<button class="add" data-id="cool-mist-humidifier">Add to cart</button></article><article class="card"><h2>Heated Neck &amp; Shoulder Wrap</h2><p class="tag">Heat right where you carry the stress.</p>
+<div class="price">$49.99</div><ul><li>Drapes over neck and shoulders</li><li>Adjustable heat levels</li><li>Auto shut-off</li><li>Free US shipping</li></ul>
+<button class="add" data-id="neck-wrap">Add to cart</button></article><article class="card"><h2>Rechargeable Hand Warmers (2-pack)</h2><p class="tag">Warm hands, no disposables.</p>
+<div class="price">$32.99</div><ul><li>Two pocket-size warmers</li><li>USB-C rechargeable</li><li>Multiple heat levels</li><li>Free US shipping</li></ul>
+<button class="add" data-id="hand-warmer">Add to cart</button></article><article class="card"><h2>USB Heated Eye Mask</h2><p class="tag">Warm, dark, ten minutes of quiet.</p>
+<div class="price">$24.99</div><ul><li>Adjustable warm settings</li><li>Plugs into any USB port</li><li>Soft, washable cover</li><li>Free US shipping</li></ul>
+<button class="add" data-id="heated-eye-mask">Add to cart</button></article><article class="card"><h2>Reusable Pet Hair Roller</h2><p class="tag">Pet hair off the couch, no refills.</p>
+<div class="price">$19.99</div><ul><li>Reusable, no sticky sheets</li><li>Works on couches, beds and clothes</li><li>Empties in one click</li><li>Free US shipping</li></ul>
+<button class="add" data-id="pet-hair-roller">Add to cart</button></article></main>
+<aside id="drawer"><div style="display:flex;justify-content:space-between"><h2 style="margin:0">Your cart</h2><button id="close" style="border:0;background:none;font-size:22px;cursor:pointer">×</button></div>
+<div id="lines"></div><p><b>Total: <span id="total">$0.00</span></b> · Free US shipping</p>
+<button id="checkout" disabled>Checkout opening soon</button><p class="note">Secure checkout by Stripe</p></aside>
+<footer>Pinewood Goods · Galloway, NJ · <a href="../legal/terms.html">Terms</a> · <a href="../legal/privacy.html">Privacy</a> · <a href="../legal/refund.html">Returns</a></footer>
+<script>
+const P={"door-draft-stopper": {"n": "Under-Door Draft Stopper", "p": 1999}, "cool-mist-humidifier": {"n": "Quiet Cool-Mist Humidifier", "p": 3999}, "neck-wrap": {"n": "Heated Neck & Shoulder Wrap", "p": 4999}, "hand-warmer": {"n": "Rechargeable Hand Warmers (2-pack)", "p": 3299}, "heated-eye-mask": {"n": "USB Heated Eye Mask", "p": 2499}, "pet-hair-roller": {"n": "Reusable Pet Hair Roller", "p": 1999}},API="";
+let cart={};try{cart=JSON.parse(localStorage.cart||"{}")}catch(e){}
+const $=s=>document.querySelector(s),money=c=>"$"+(c/100).toFixed(2);
+function save(){try{localStorage.cart=JSON.stringify(cart)}catch(e){}render()}
+function render(){let t=0,c=0,h="";for(const[id,q]of Object.entries(cart)){if(!P[id]||q<1){delete cart[id];continue}t+=P[id].p*q;c+=q;
+h+=`<div class="line"><span>${P[id].n}</span><span class="q"><button data-d="${id}">−</button> ${q} <button data-i="${id}">+</button></span><span>${money(P[id].p*q)}</span></div>`}
+$("#lines").innerHTML=h||"<p>Your cart is empty.</p>";$("#total").textContent=money(t);$("#count").textContent=c}
+document.addEventListener("click",ev=>{const b=ev.target;if(b.dataset.id){cart[b.dataset.id]=(cart[b.dataset.id]||0)+1;save();$("#drawer").classList.add("open")}
+if(b.dataset.i){cart[b.dataset.i]=Math.min(10,cart[b.dataset.i]+1);save()}if(b.dataset.d){cart[b.dataset.d]--;save()}});
+$("#cartbtn").onclick=()=>$("#drawer").classList.add("open");$("#close").onclick=()=>$("#drawer").classList.remove("open");
+$("#checkout").onclick=async()=>{if(!API||!Object.keys(cart).length)return;$("#checkout").disabled=true;$("#checkout").textContent="Opening checkout…";
+try{const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({cart})});const d=await r.json();if(d.url){location=d.url;return}throw 0}
+catch(e){alert("Checkout couldn't open. Please try again.");$("#checkout").disabled=false;$("#checkout").textContent="Checkout"}};
+if(location.search.includes("paid=1")){cart={};save();$("#paid").style.display="block"}render();
+</script></body></html>
