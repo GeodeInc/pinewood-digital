@@ -9,9 +9,9 @@
 <meta property="og:title" content="Episode Notes — your episode, written up and ready to post">
 <meta property="og:description" content="Show notes, chapters, newsletter blurb and social posts within 48 hours. Free sample before you pay.">
 <meta property="og:type" content="website">
-<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <style>
-:root{--g:#1D2D23;--c:#FAF8F0;--a:#E0A100;--x:#0F766E;--m:#4a5a50}
+:root{--g:#1D2D23;--c:#FAF8F0;--a:#2DD4BF;--x:#0F766E;--m:#4a5a50;--t:#E6F4F1}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--c);color:var(--g);line-height:1.55;font-size:17px}
 a{color:inherit}
@@ -25,9 +25,11 @@ p{margin:0 0 14px}
 .btn{display:inline-block;background:var(--a);color:var(--g);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:10px;font-size:17px}
 .btn:hover{filter:brightness(1.07)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--x);outline-offset:3px}
+.hero :focus-visible,.pricecard :focus-visible,footer :focus-visible{outline-color:var(--a)}
 .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;color:var(--x);margin-bottom:10px}
 header.hero{background:var(--g);color:var(--c);padding:22px 0 72px}
 .hero nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px;font-weight:700}
+.hero nav img{display:block;height:53px;width:auto}
 .hero nav span{opacity:.75;font-weight:400;font-size:14px}
 .hero .kicker{color:var(--a)}
 .hero p.lead{font-size:20px;max-width:640px;opacity:.92}
@@ -40,7 +42,7 @@ header.hero{background:var(--g);color:var(--c);padding:22px 0 72px}
 .card h3{margin-bottom:8px}
 .problem{max-width:720px}
 .problem p{font-size:19px}
-.alt{background:#F1EEE2}
+.alt{background:var(--t)}
 .sample{background:#fff;border-radius:14px;border:1px solid #e6e2d4;overflow:hidden;display:flex;flex-direction:column}
 .sample header{background:var(--g);color:var(--c);padding:16px 20px}
 .sample header .tag{display:inline-block;background:var(--a);color:var(--g);font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;margin-bottom:8px}
@@ -73,7 +75,7 @@ footer p{margin:6px 0;opacity:.9}
 <body>
 <header class="hero">
   <div class="w">
-    <nav><div>Episode Notes</div><span>by Pinewood Digital</span></nav>
+    <nav><img src="img/lockup-reverse.svg" alt="Episode Notes" width="166" height="53"></nav>
     <div class="kicker">For independent B2B &amp; expert podcasters</div>
     <h1>Your episode, written up and ready to post, within 48 hours.</h1>
     <p class="lead">Show notes, chapter timestamps, a newsletter blurb and five social posts for every episode, so the work you put into recording keeps paying off after you hit publish.</p>
@@ -177,7 +179,7 @@ If you've been ending your days feeling you should have done more, this week's e
       <div class="big">$99<span style="font-size:20px;color:var(--c)">/mo</span></div>
       <p style="margin-top:8px;opacity:.8">Regular price <s>$149/mo</s> · up to 4 episodes a month</p>
       <ul><li>SEO show notes</li><li>Chapter timestamps</li><li>Newsletter blurb</li><li>5 social posts per episode</li><li>48-hour turnaround, one round of edits</li><li>No contract, cancel anytime</li></ul>
-      <a class="btn" href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20I'm%20interested&amp;body=My%20podcast%20(link%20or%20RSS)%3A%20">Start with a free sample</a>
+      <a class="btn" href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20I'm%20interested&amp;body=My%20podcast%20(link%20or%20RSS)%3A%20">Start with a free sample</a><p class="small" style="margin-top:14px">Already sure? <a href="https://buy.stripe.com/5kQ3cv2w21q79077p197G07">Start at the regular $149/mo</a> · Founding price: <a href="mailto:localprofilecareco@gmail.com?subject=Episode%20Notes%20%E2%80%94%20founding%20price">email us</a></p>
     </div>
   </div>
 </section>
