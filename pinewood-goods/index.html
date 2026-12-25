@@ -9,86 +9,119 @@
 <meta property="og:title" content="Pinewood Goods: cozy things for cold months">
 <meta property="og:description" content="Small fixes for drafts, snowy windshields, dark closets and dry rooms. Free US shipping.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <style>
-:root{--a:#8F2D4A;--tint:#F8ECEF;--pine:#1D2D23;--cream:#FAF8F0;--line:#DDD8C8;--mute:#55645A;--serif:ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+:root{--a:#8F2D4A;--tint:#F8ECEF;--pine:#1D2D23;--cream:#FAF8F0;--line:#E0DBCC;--mute:#55645A;--serif:ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+[hidden]{display:none!important}
 body{margin:0;background:var(--cream);color:var(--pine);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 a{color:inherit;text-underline-offset:3px}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid #B07D00;outline-offset:3px}
-h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.025em;margin:0}
-h1{font-size:clamp(44px,6.4vw,84px);line-height:1}
+h1,h2,.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(46px,7vw,92px);line-height:.98;letter-spacing:-.035em}
 h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08}
 h3{font-size:16px;line-height:1.35;margin:0}
 p{margin:0}
 .w{max-width:1200px;margin:auto;padding-inline:24px}
+.mute{color:var(--mute)}
 .bar{background:var(--pine);color:var(--cream);text-align:center;font-size:13px;padding:8px 16px}
 header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
 header img{display:block;height:36px;width:auto}
 nav{display:flex;align-items:center;gap:28px}
 nav a{text-decoration:none}
 .plain{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px}
-#cartbtn{text-decoration:none;font-weight:600}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--a);color:#fff;border:1px solid var(--a);border-radius:6px;font-weight:600;text-decoration:none}
+#cartbtn{text-decoration:none;font-weight:600;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--a);color:#fff;border:1px solid var(--a);border-radius:8px;font-weight:600;text-decoration:none}
 .btn:hover{filter:brightness(.9)}
 .btn:disabled{opacity:.5;cursor:default;filter:none}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--tint)}
-.hero .copy{align-self:center;justify-self:end;max-width:600px;padding:64px 56px 64px 24px}
-.hero .copy p{font-size:19px;max-width:23em;margin:24px 0 32px}
-.hero figure{margin:0;position:relative;aspect-ratio:1;max-height:720px;width:100%}
-.hero figure svg{position:absolute;inset:0;width:100%;height:100%}
-.hero figcaption{position:absolute;left:16px;bottom:16px;background:var(--cream);border-radius:6px;padding:8px 14px;font-size:14px}
-.solo{grid-template-columns:1fr}
-.trust{border-bottom:1px solid var(--line)}
+.btn.ghost{background:none;color:var(--a)}
+.ph{display:block;width:100%;height:100%;mix-blend-mode:multiply}
+.frame{background:#fff;border-radius:8px;aspect-ratio:1;overflow:hidden;padding:4%}
+
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:center;padding-block:56px}
+.hero p{font-size:19px;max-width:24em;margin:24px 0 32px}
+.tiles{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;align-items:end}
+.tiles a{text-decoration:none;font-size:14px}
+.tiles .frame{margin-bottom:8px}
+.tiles a:first-child .frame{aspect-ratio:3/4}
+.trust{border-block:1px solid var(--line)}
 .trust ul{list-style:none;margin:0 auto;padding-block:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px;font-size:14px;color:var(--mute)}
 .trust b{display:block;color:var(--pine);font-weight:600}
 .block{padding-top:96px;scroll-margin-top:40px}
 .head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:8px 32px;margin-bottom:32px}
-.head p{color:var(--mute)}
-#items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 24px}
-.card{display:flex;flex-direction:column;align-items:flex-start}
-.pic{width:100%;aspect-ratio:1;background:#fff;border-radius:6px;position:relative;margin-bottom:16px}
-.pic>svg{position:absolute;inset:8%;width:84%;height:84%}
-.info{display:flex;flex-direction:column;align-items:flex-start;width:100%;flex:1}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 24px}
+.card{display:flex;flex-direction:column;border-radius:8px;scroll-margin-top:88px}
+.card>a{text-decoration:none;display:block;flex:1}
+.card .frame{margin-bottom:14px}
+.card:hover h3{text-decoration:underline;text-underline-offset:3px}
 .tag{color:var(--mute);margin-top:4px}
-.price{font-weight:600;font-size:18px;margin-top:12px}
-.ship{font-size:13px;color:var(--mute)}
-details.more{width:100%;margin-top:8px;font-size:14px;color:var(--mute)}
-details.more summary{cursor:pointer;padding:6px 0;color:var(--pine)}
-details.more ul{margin:0;padding-left:18px}
-.card .btn{width:100%;margin-top:auto}
-.info details.more{margin-bottom:16px}
-.card.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;padding-bottom:48px;border-bottom:1px solid var(--line)}
-.feature .pic{margin:0;aspect-ratio:4/3}
-.feature h3{font:500 clamp(28px,3vw,38px)/1.12 var(--serif);letter-spacing:-.02em}
+.price{font-weight:600;font-size:18px;margin-top:10px}
+.ship{font-size:13px;color:var(--mute);margin-bottom:14px}
+.card.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 56px;align-content:center;padding-bottom:56px;border-bottom:1px solid var(--line);border-radius:0}
+.feature>a{display:contents}
+.feature .frame{grid-row:1/3;margin:0;aspect-ratio:4/3}
+.feature .info{align-self:end}
+.feature h3{font:500 clamp(28px,3vw,40px)/1.12 var(--serif);letter-spacing:-.02em}
 .feature .tag{font-size:19px;margin-top:12px}
-.feature .price{font-size:24px;margin-top:24px}
-.feature .btn{margin:0;width:auto;min-width:220px}
-.band{background:var(--pine);color:var(--cream);margin-top:96px;padding-block:80px}
+.feature .price{font-size:24px;margin-top:20px}
+.feature>.btn{justify-self:start;align-self:start;min-width:220px}
+
+.band{background:var(--tint);margin-top:96px;padding-block:80px}
 .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px;align-items:start}
 .band p+p{margin-top:16px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq details:first-child{border-top:1px solid var(--line)}
-.faq summary{cursor:pointer;font-weight:600;padding:18px 0}
-.faq p{color:var(--mute);padding-bottom:18px;max-width:38em}
+.acc details{border-bottom:1px solid var(--line)}
+.acc details:first-child{border-top:1px solid var(--line)}
+.acc summary{cursor:pointer;font-weight:600;padding:16px 0}
+.acc details>div{color:var(--mute);padding-bottom:18px;max-width:38em}
+
+.crumb{padding-block:12px;font-size:14px}
+.crumb a{display:inline-block;padding:10px 0}
+.pdp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+.gal{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:8px;background:#fff}
+.track::-webkit-scrollbar{display:none}
+.track button{flex:0 0 100%;scroll-snap-align:center;border:0;border-radius:0;cursor:zoom-in;display:block}
+.count{position:absolute;right:12px;top:12px;background:var(--cream);border-radius:20px;padding:2px 12px;font-size:13px}
+.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;padding:4px}
+.thumbs button{flex:0 0 76px;width:76px;border:1px solid var(--line);padding:3px}
+.thumbs button[aria-current=true]{border:2px solid var(--pine)}
+.buy h1{font-size:clamp(32px,3.6vw,46px);line-height:1.08;letter-spacing:-.02em}
+.buy .tag{font-size:18px;margin-top:12px}
+.buy .price{font-size:28px;margin:20px 0}
+.row{display:flex;gap:12px;align-items:stretch}
+.row .btn{flex:1}
+.step{display:flex;align-items:center;border:1px solid #8A8F88;border-radius:8px;background:#fff}
+.step button{width:44px;height:100%;min-height:44px;background:none;border:0;font-size:18px}
+.step button:disabled{opacity:.35;cursor:default}
+.step output{min-width:28px;text-align:center}
+.assure{list-style:none;padding:16px 0;margin:20px 0;border-block:1px solid var(--line);font-size:14px}
+.buy .bul{margin:0 0 24px;padding-left:18px}
+.buy .bul li{margin-bottom:6px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 24px}
+dd{margin:0}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:12px;align-items:center;justify-content:space-between;background:var(--cream);border-top:1px solid var(--line);padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+
 footer{border-top:1px solid var(--line);margin-top:96px;padding-block:56px 40px;font-size:14px}
-footer .grid{display:grid;grid-template-columns:minmax(0,5fr) repeat(2,minmax(0,2fr));gap:32px}
-footer ul{list-style:none;margin:8px 0 0;padding:0;line-height:2.2}
+footer .fg{display:grid;grid-template-columns:minmax(0,5fr) repeat(2,minmax(0,2fr));gap:32px}
+footer ul{list-style:none;margin:8px 0 0;padding:0;line-height:2.4}
 footer .by{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-dialog{margin:0 0 0 auto;height:100%;max-height:100%;width:min(440px,100%);max-width:100%;border:0;padding:0;background:var(--cream);color:var(--pine)}
-dialog[open]{display:flex;flex-direction:column}
-dialog::backdrop{background:rgba(29,45,35,.5)}
+
+dialog{padding:0;border:0;background:var(--cream);color:var(--pine)}
+dialog::backdrop{background:rgba(29,45,35,.6)}
+#drawer{margin:0 0 0 auto;height:100%;max-height:100%;width:min(440px,100%);max-width:100%}
+#drawer[open]{display:flex;flex-direction:column}
 .dhead,.dfoot{padding:16px 24px}
 .dhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
 .dhead h2{font-size:28px}
 #lines{flex:1;overflow:auto;padding:0 24px}
 .line{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
-.line svg{width:72px;height:72px;background:#fff;border-radius:6px}
+.line .frame{width:72px;height:72px;padding:4px}
 .q{display:flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap}
-.q button:not(.plain){width:44px;height:44px;background:#fff;border:1px solid #8A8F88;border-radius:6px}
+.q button:not(.plain){width:44px;height:44px;background:#fff;border:1px solid #8A8F88;border-radius:8px}
 .q button:disabled{opacity:.4;cursor:default}
 .q .plain{font-size:13px;color:var(--mute)}
 .empty{padding:40px 0;text-align:center}
@@ -97,51 +130,64 @@ dialog::backdrop{background:rgba(29,45,35,.5)}
 .sum{display:flex;justify-content:space-between;font-size:18px;font-weight:600}
 .note{font-size:13px;color:var(--mute)}
 #err{color:#B3261E;font-size:14px}
+#zoom{width:min(92vw,92vh);max-width:none}
+#zoom .frame{border-radius:0;padding:0}
+.zbar{display:flex;justify-content:space-between;align-items:center;padding:4px 16px}
+.zbar button{min-width:44px}
 #paid{background:#E2EFE4;text-align:center;padding:16px}
+
 @media(max-width:900px){
-.hero,.cols,.card.feature{grid-template-columns:minmax(0,1fr)}
-.hero .copy{justify-self:start;padding:40px 24px}
+.hero,.cols,.card.feature,.pdp{grid-template-columns:minmax(0,1fr)}
+.hero{gap:32px;padding-block:32px 40px}
 .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-#items{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px}
-.card.feature{gap:16px}
-.feature .btn{width:100%}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 12px}
+.feature .frame{grid-row:auto;margin-bottom:16px}
+.feature>.btn{justify-self:stretch}
+.pdp{gap:24px}
 .block{padding-top:56px}
 .band{margin-top:56px;padding-block:48px}
-footer{margin-top:56px}
-footer .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-footer .grid>div:first-child{grid-column:1/-1}
+footer{margin-top:56px;padding-bottom:104px}
+footer .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+footer .fg>div:first-child{grid-column:1/-1}
+.sticky{display:flex}
 }
-@media(max-width:480px){.w{padding-inline:16px}nav a{display:none}.card:not(.feature) .tag{font-size:14px}}
-@media(max-width:359px){#items{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){.w{padding-inline:16px}nav{gap:18px}nav .faqlink{display:none}.card:not(.feature) .tag{font-size:14px}.card .btn{padding:0 8px}}
+@media(prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}.flash{animation:flash 2s}}
+@keyframes flash{30%{box-shadow:0 0 0 4px var(--a)}}
 </style>
 </head>
 <body>
 <div id="paid" role="status" hidden>Thanks, your order is in. A receipt is on its way to your email.</div>
 <div class="bar">Free US shipping on everything</div>
-<header><div class="w"><a href="./"><img src="img/lockup.svg" alt="Pinewood Goods home"></a><nav aria-label="Main"><a href="#shop">Shop</a><a href="#faq">Questions</a><button class="plain" id="cartbtn">Cart (<span id="count">0</span>)</button></nav></div></header>
+<header><div class="w"><a href="#"><img src="img/lockup.svg" alt="Pinewood Goods home"></a><nav aria-label="Main"><a href="#shop">Shop</a><a class="faqlink" href="#faq">Questions</a><button class="plain" id="cartbtn">Cart (<span id="count">0</span>)</button></nav></div></header>
+
 <main>
-<div class="hero" id="hero">
-<div class="copy"><h1 id="tagline">Cozy things for cold months.</h1><p>Drafty doors, snowy windshields, dark closets. A short list of small fixes for the winter annoyances at home.</p><a class="btn" href="#shop">Shop the fixes</a></div>
+<div id="home">
+<div class="w hero">
+<div><h1 id="tagline">Cozy things for cold months.</h1><p>Drafty doors, snowy windshields, dark closets. A short list of small fixes for the winter annoyances at home.</p><a class="btn" href="#shop">Shop the fixes</a></div>
+<div class="tiles" id="tiles"></div>
 </div>
 <div class="trust"><ul class="w">
-<li><b>Free US shipping</b>Time listed on each item</li>
+<li><b>Free US shipping</b>Delivery time listed on each item</li>
 <li><b>30-day returns</b>On unused items</li>
 <li><b>Damaged or lost?</b>We replace or refund</li>
 <li><b>Secure checkout</b>Card payment by Stripe</li>
 </ul></div>
-<section class="w block" id="shop"><div class="head"><h2>The winter shelf</h2><p>Pick the thing that’s bugging you.</p></div><div id="items"></div><noscript><p>Turn on JavaScript to see the shop.</p></noscript></section>
-<section class="band"><div class="w cols"><h2>A small shop in Galloway, New Jersey.</h2><div><p>We keep the list short: things for drafts, snow, dark corners and dry air. Each card says what the item does, its size where it matters, and where it ships from.</p><p>A third-party supplier ships each order, some from US stock and some from China. If something is wrong with yours, email <a href="mailto:localprofilecareco@gmail.com">localprofilecareco@gmail.com</a>.</p></div></div></section>
-<section class="w block cols" id="faq"><h2>Questions</h2><div class="faq">
-<details><summary>How long does shipping take?</summary><p>It depends on the item, and each one lists its usual time. Items from China take longer, and their times are counted after processing. An order with several items may arrive in separate packages. We ship to US addresses only and don’t guarantee a date.</p></details>
-<details><summary>What if you can’t ship my order?</summary><p>If we can’t ship within 30 days, we email you, and you can wait or cancel for a full refund.</p></details>
-<details><summary>Can I return something?</summary><p>Yes, unused items within 30 days of delivery. Email us first and we’ll send the return address and tell you any return shipping cost before you send anything.</p></details>
-<details><summary>My order arrived damaged, or never arrived.</summary><p>Email us and we’ll replace it or refund you.</p></details>
-<details><summary>How do I pay?</summary><p>By card on Stripe’s checkout page. We never see your card number.</p></details>
+<section class="w block" id="shop"><div class="head"><h2>The winter shelf</h2><p class="mute">Pick the thing that’s bugging you.</p></div><div class="grid" id="items"></div><noscript><p>Turn on JavaScript to see the shop.</p></noscript></section>
+<section class="band"><div class="w cols"><h2>A small shop in Galloway, New Jersey.</h2><div><p>We keep the list short: things for drafts, snow, dark corners and dry air. Each page says what the item does, its size where it matters, and how long it usually takes to arrive.</p><p>A third-party supplier ships each order, some from US stock and some from China. If something is wrong with yours, email <a href="mailto:localprofilecareco@gmail.com">localprofilecareco@gmail.com</a>.</p></div></div></section>
+<section class="w block cols" id="faq"><h2>Questions</h2><div class="acc">
+<details><summary>How long does shipping take?</summary><div>It depends on the item, and each one lists its usual time. Items from China take longer, and their times are counted after processing. An order with several items may arrive in separate packages. We ship to US addresses only and don’t guarantee a date.</div></details>
+<details><summary>What if you can’t ship my order?</summary><div>If we can’t ship within 30 days, we email you, and you can wait or cancel for a full refund.</div></details>
+<details><summary>Can I return something?</summary><div>Yes, unused items within 30 days of delivery. Email us first and we’ll send the return address and tell you any return shipping cost before you send anything.</div></details>
+<details><summary>My order arrived damaged, or never arrived.</summary><div>Email us and we’ll replace it or refund you.</div></details>
+<details><summary>How do I pay?</summary><div>By card on Stripe’s checkout page. We never see your card number.</div></details>
 </div></section>
+</div>
+<div id="product" hidden></div>
 </main>
+
 <footer><div class="w">
-<div class="grid">
+<div class="fg">
 <div><img src="img/lockup.svg" alt="Pinewood Goods" width="180"><p>Pinewood Goods · Galloway, NJ</p></div>
 <!-- published layout is <slug>/index.html + <slug>/legal/, so no "../" on legal links -->
 <div><b>Help</b><ul><li><a href="#faq">Questions</a></li><li><a href="legal/refund.html">Returns</a></li><li><a href="mailto:localprofilecareco@gmail.com">Email us</a></li></ul></div>
@@ -149,13 +195,16 @@ footer .grid>div:first-child{grid-column:1/-1}
 </div>
 <div class="by"><span>Pinewood Digital, operated by Taylor Houghtaling</span><span>localprofilecareco@gmail.com</span></div>
 </div></footer>
+
 <dialog id="drawer" aria-labelledby="carth">
-<div class="dhead"><h2 id="carth">Your cart</h2><button class="plain" id="close">Close</button></div>
+<div class="dhead"><h2 id="carth">Your cart</h2><button class="plain" data-close>Close</button></div>
 <div id="lines"></div>
-<div class="dfoot"><p class="sum"><span>Total</span><span id="total" aria-live="polite">$0.00</span></p><p class="note">Free US shipping. Some items ship separately.</p><button class="btn" id="checkout">Checkout</button><p id="err" role="alert"></p></div>
+<div class="dfoot"><p class="sum"><span>Total</span><span id="total" aria-live="polite">$0.00</span></p><p class="note">Free US shipping. Items may arrive separately.</p><button class="btn" id="checkout">Checkout</button><p id="err" role="alert"></p></div>
 </dialog>
+<dialog id="zoom" aria-label="Enlarged photo"><div class="zbar"><button class="plain" data-z="-1" aria-label="Previous photo">←</button><button class="plain" data-z="1" aria-label="Next photo">→</button><button class="plain" data-close>Close</button></div><div class="frame" id="zoomed"></div></dialog>
+
 <script>
-const P=[{"id": "door-draft-stopper", "name": "Stick-On Door Draft Stopper (39 in)", "price": 1999, "tagline": "Stop the cold coming in under the door.", "bullets": ["Grey silicone strip that sticks to the bottom of your door", "39 inches long; trim to fit", "Helps block cold drafts and dust", "Free US shipping \u00b7 usually 3\u20138 business days"], "img": "img/door-seal.jpg"}, {"id": "windshield-snow-cover", "name": "Windshield Snow Cover with Side Flaps", "price": 1999, "tagline": "Lift off the snow instead of scraping it.", "bullets": ["Silver-coated cloth with a black reverse", "Main panel 59 x 28 in, 79 in wide including the side flaps", "One cover; measure your windshield first, fit depends on the vehicle", "For parked cars: remove completely before driving", "Free US shipping \u00b7 usually 3\u20137 business days"], "img": "https://cf.cjdropshipping.com/17974656/57df0289-d151-4dec-b49f-9b9b49862f9e.jpg"}, {"id": "pet-hair-roller", "name": "Reusable Pet Hair Remover Roller (Blue)", "price": 1999, "tagline": "Pet hair off the couch, no sticky refills.", "bullets": ["Roll it back and forth on sofas, beds, blankets and clothes", "No sticky sheets to replace", "Hair collects in a built-in bin; press the top button to empty", "One roller, blue", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "img": "https://cf.cjdropshipping.com/1617961882551.jpg"}, {"id": "motion-closet-light", "name": "Rechargeable Motion Sensor Light Bar (12 in)", "price": 2299, "tagline": "Light the closet or stairs without finding a switch.", "bullets": ["Turns on when it senses someone nearby", "Rechargeable built-in battery, no wiring", "Sticks on magnetically", "Three light colors; silver, 30 cm (about 12 in) long", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "img": "https://cf.cjdropshipping.com/quick/product/de17e81d-548b-4989-a100-dd153896a799.jpg"}, {"id": "flower-humidifier", "name": "Mini Flower Humidifier, USB (Green)", "price": 2499, "tagline": "A little mist for a dry desk or nightstand.", "bullets": ["260 ml water tank", "Plugs into USB", "Turns itself off after 4 hours", "Built-in night light; green sunflower design, for a desk or bedside, not a whole room", "Free US shipping \u00b7 usually 4\u20139 business days in transit, after processing (ships from China)"], "img": "https://cf.cjdropshipping.com/quick/product/af2dafff-4050-45b5-bcca-60322e37d7d8.jpg"}, {"id": "window-seal-strip", "name": "Self-Adhesive Window & Door Seal Strip (White)", "price": 1699, "tagline": "Close the gap where the draft gets in.", "bullets": ["5 m (about 16 ft) total: two 2.5 m strips you pull apart", "D profile, 9 mm wide x 6 mm high", "Self-adhesive backing; peel and press", "Helps block drafts and dust around windows and doors", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "img": "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/9e593674-9a64-4c9a-a01b-bec0c1be6806.jpg"}, {"id": "fabric-shaver", "name": "Rechargeable Fabric Shaver", "price": 2299, "tagline": "Shave the pills off your sweaters.", "bullets": ["Removes fuzz balls from sweaters and other knits", "Rechargeable, Type-C charging cable included", "Digital battery display; stops if the mesh cover comes off", "One blade head, purple", "Free US shipping \u00b7 usually 4\u20139 business days in transit, after processing (ships from China)"], "img": "https://oss-cf.cjdropshipping.com/product/2026/12/21/06/afccef14-b587-46c1-a274-2f078bd56a21.jpg"}],API="https://pinewood-checkout.localprofilecareco.workers.dev",BRAND={"name": "Pinewood Goods", "tagline": "Cozy things for cold months.", "accent": "#8F2D4A", "accent_light": "#F2A3B3", "accent_on": "both", "accent_note": "accent on cream/surface; accent_light on pine", "tint": "#F8ECEF", "voice": ["Name the winter annoyance first, then the fix", "Say what the item does and the price; no health or energy-saving promises", "Warm and short, like a neighbour's tip"], "use_words": ["cozy", "warm", "drafty", "cold floors", "dry air", "fix", "winter", "gift"], "avoid_words": ["miracle", "pain relief", "cuts your bill", "selling fast", "best-seller"], "hook_angles": ["The annoyance: cold air under the door", "Before/after: drafty doorway, blocked doorway", "Gift for someone who is always cold", "One room made cozier"], "hashtags": ["#cozyhome", "#winterhacks", "#cozyseason", "#winterhome", "#giftideas", "#pinewoodgoods"], "mark": "brand/mark.svg", "why": "Cold-weather buyers search for a specific annoyance (drafts, dry air, cold hands), so copy leads with it. Cranberry reads as winter and keeps Goods distinct from the ember (Local Profile Care) and teal (Episode Notes).", "researched": ["https://bobvila.com/articles/best-door-draft-stopper", "https://www.apartmenttherapy.com/stylish-products-to-stop-cold-drafts-at-home-238718", "https://www.realhomes.com/us/buying-guides/best-draft-stopper", "https://www.hgtv.com/shopping/news-and-trends/gifts-for-people-who-are-always-cold"], "logos": {"icon.svg": "brand/icon.svg", "icon-reverse.svg": "brand/icon-reverse.svg", "wordmark.svg": "brand/wordmark.svg", "wordmark-reverse.svg": "brand/wordmark-reverse.svg", "lockup.svg": "brand/lockup.svg", "lockup-reverse.svg": "brand/lockup-reverse.svg", "avatar-1080.png": "brand/avatar-1080.png"}, "updated": "2026-12-24"};
+const P=[{"id": "door-draft-stopper", "name": "Stick-On Door Draft Stopper (39 in)", "price": 1999, "tagline": "Stop the cold coming in under the door.", "bullets": ["Grey silicone strip that sticks to the bottom of your door", "39 inches long; trim to fit", "Helps block cold drafts and dust", "Free US shipping \u00b7 usually 3\u20138 business days"], "images": ["https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/4AEK38ZYYY8HETHFPM0NKFDWFW.jpg", "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6BK22JPDRF8T3SJDCKVKTJ1RJY.jpg", "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/56RP638PH78J98KP9E1X7592BP.jpg", "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/5F1T75N1GP98YSFGK5Z7SJ4MC0.jpg", "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2NAHZ694P39MG8YZ2QJRE22SZN.jpg", "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/78DB5CHXXF9799HRAXCHTJQZV6.jpg"], "details": {"weight_g": "215", "material": "[\"Plastic\"]"}, "days": "2-8", "ship_from": "US", "img": "img/door-seal.jpg"}, {"id": "windshield-snow-cover", "name": "Windshield Snow Cover with Side Flaps", "price": 1999, "tagline": "Lift off the snow instead of scraping it.", "bullets": ["Silver-coated cloth with a black reverse", "Main panel 59 x 28 in, 79 in wide including the side flaps", "One cover; measure your windshield first, fit depends on the vehicle", "For parked cars: remove completely before driving", "Free US shipping \u00b7 usually 3\u20137 business days"], "images": ["https://cf.cjdropshipping.com/17974656/57df0289-d151-4dec-b49f-9b9b49862f9e.jpg", "https://cf.cjdropshipping.com/17974656/e469c136-bf49-40c4-a81d-88274bb42ffe.jpg", "https://cf.cjdropshipping.com/17974656/ea93de56-fe85-4dfe-9fe8-5cad97364861.jpg"], "details": {"weight_g": "76", "material": "[\"Cloth\"]"}, "days": "3-7", "ship_from": "US", "img": "https://cf.cjdropshipping.com/17974656/57df0289-d151-4dec-b49f-9b9b49862f9e.jpg"}, {"id": "pet-hair-roller", "name": "Reusable Pet Hair Remover Roller (Blue)", "price": 1999, "tagline": "Pet hair off the couch, no sticky refills.", "bullets": ["Roll it back and forth on sofas, beds, blankets and clothes", "No sticky sheets to replace", "Hair collects in a built-in bin; press the top button to empty", "One roller, blue", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "images": ["https://cf.cjdropshipping.com/1617961882551.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/09/02/e972decd-b7e3-4c57-9951-2573b6c10c4c.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/23/02/a0a5b62f-a700-48e8-877d-3fe224e26232.jpg", "https://oss-cf.cjdropshipping.com/product/2026/10/28/12/c0c773af-e042-4a41-9b98-ef259c5a858e.jpg", "https://oss-cf.cjdropshipping.com/product/2025/11/26/12/a0587817-c0c5-4d0b-ae00-70e5783d83e1.jpg", "https://cf.cjdropshipping.com/1615203197680.jpg", "https://oss-cf.cjdropshipping.com/product/2023/11/08/09/358e7ec5-b10c-480b-aefa-071f07c87391.png", "https://oss-cf.cjdropshipping.com/product/2026/11/14/07/3036c9d2-3762-4a0e-826e-f28f30f03c81.jpg", "https://oss-cf.cjdropshipping.com/product/2025/08/23/03/3fc821c4-437e-4985-a226-6f1e25d133f7.jpg", "https://oss-cf.cjdropshipping.com/product/2025/11/27/08/d548daaa-d603-4c0e-9bd8-636765c6e926.jpg"], "details": {"weight_g": "104.00-1392.00", "material": "[\"Plastic\"]"}, "days": "5-11", "ship_from": "CN", "img": "https://cf.cjdropshipping.com/1617961882551.jpg"}, {"id": "motion-closet-light", "name": "Rechargeable Motion Sensor Light Bar (12 in)", "price": 2299, "tagline": "Light the closet or stairs without finding a switch.", "bullets": ["Turns on when it senses someone nearby", "Rechargeable built-in battery, no wiring", "Sticks on magnetically", "Three light colors; silver, 30 cm (about 12 in) long", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "images": ["https://cf.cjdropshipping.com/quick/product/de17e81d-548b-4989-a100-dd153896a799.jpg", "https://cf.cjdropshipping.com/quick/product/ba28dcfa-650f-4fc8-9f77-1f678ff6ca09.jpg", "https://oss-cf.cjdropshipping.com/product/2026/08/11/07/ed152f32-a3b9-4c67-9282-566ecd82fe93.jpg", "https://cf.cjdropshipping.com/quick/product/edcca7b4-111b-44d1-9ccb-0b2e0ae19c07.jpg", "https://cf.cjdropshipping.com/quick/product/eeab154d-a177-4078-a3ee-d85795f0642c.jpg", "https://oss-cf.cjdropshipping.com/product/2026/08/20/09/eaff8d82-6668-4ea8-a257-a95bffc852be.jpg", "https://oss-cf.cjdropshipping.com/product/2026/08/11/07/959e5ac3-8dd8-4b64-adb2-2f80a7213b74.jpg", "https://oss-cf.cjdropshipping.com/product/2025/09/02/07/1723acbb-3ce5-43e0-ba20-d8924fda2324_trans.jpeg", "https://cf.cjdropshipping.com/quick/product/05649086-e337-497d-ba79-32b5a62185e9.jpg", "https://oss-cf.cjdropshipping.com/product/2026/08/11/07/e3a422f0-36e7-44ba-b2eb-a9f62829cc78.jpg"], "details": {"weight_g": "62.00-1350.00", "material": "[\"Plastic\"]"}, "days": "5-11", "ship_from": "CN", "img": "https://cf.cjdropshipping.com/quick/product/de17e81d-548b-4989-a100-dd153896a799.jpg"}, {"id": "flower-humidifier", "name": "Mini Flower Humidifier, USB (Green)", "price": 2499, "tagline": "A little mist for a dry desk or nightstand.", "bullets": ["260 ml water tank", "Plugs into USB", "Turns itself off after 4 hours", "Built-in night light; green sunflower design, for a desk or bedside, not a whole room", "Free US shipping \u00b7 usually 4\u20139 business days in transit, after processing (ships from China)"], "images": ["https://cf.cjdropshipping.com/quick/product/af2dafff-4050-45b5-bcca-60322e37d7d8.jpg", "https://cf.cjdropshipping.com/quick/product/082af255-52f6-4253-bd47-160cf141bee0.jpg", "https://cf.cjdropshipping.com/quick/product/72d31313-bc9d-48a9-bb90-c07c103d282a.jpg", "https://oss-cf.cjdropshipping.com/product/2024/01/15/07/480327a2-7780-43ee-ab77-b4dc858e605a.jpg", "https://oss-cf.cjdropshipping.com/product/2024/01/15/07/89d643d6-ce8c-48a7-8f1c-20e7d610c33e.jpg", "https://cf.cjdropshipping.com/quick/product/ff9951e6-af64-4823-b120-8bb317a05b8a.jpg", "https://cf.cjdropshipping.com/quick/product/281be7ee-8403-41c1-a2d3-e983c420bada.jpg", "https://oss-cf.cjdropshipping.com/product/2023/12/06/07/9cb4dd90-0e13-40ed-9c01-45c71aa56b3f.jpg", "https://cf.cjdropshipping.com/quick/product/9a34fa86-a3aa-4a6e-9122-771a71e8d381.jpg"], "details": {"weight_g": "248.00-251.00", "material": "[\"Plastic\"]"}, "days": "4-9", "ship_from": "CN", "img": "https://cf.cjdropshipping.com/quick/product/af2dafff-4050-45b5-bcca-60322e37d7d8.jpg"}, {"id": "window-seal-strip", "name": "Self-Adhesive Window & Door Seal Strip (White)", "price": 1699, "tagline": "Close the gap where the draft gets in.", "bullets": ["5 m (about 16 ft) total: two 2.5 m strips you pull apart", "D profile, 9 mm wide x 6 mm high", "Self-adhesive backing; peel and press", "Helps block drafts and dust around windows and doors", "Free US shipping \u00b7 usually 5\u201311 business days in transit, after processing (ships from China)"], "images": ["https://oss-cf.cjdropshipping.com/product/2026/12/18/02/9e593674-9a64-4c9a-a01b-bec0c1be6806.jpg", "https://cf.cjdropshipping.com/quick/product/e7ac165d-663c-45e9-8aff-3e46c7289571.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/2f684f67-52cf-49a2-9b31-4aa0e7543177_water.jpeg", "https://cf.cjdropshipping.com/quick/product/ba9a8e52-4391-4250-b08c-40ada07d1328.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/3b4de3e1-cb7a-4a42-818c-1036d11d842e.jpg", "https://cf.cjdropshipping.com/quick/product/36917ca0-b5ad-4154-917d-ffa2c582b3a0.jpg", "https://cf.cjdropshipping.com/quick/product/22527f58-c992-4baf-956b-f8c651a403bf.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/2834952b-e45c-485b-99df-d2bb8b459d51.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/24dec0b4-bd8b-4ff8-a7f6-29fcf18c0bd1.jpg"], "details": {"weight_g": "58.00-118.00", "material": "[\"Plastic\"]"}, "days": "5-11", "ship_from": "CN", "img": "https://oss-cf.cjdropshipping.com/product/2026/12/18/02/9e593674-9a64-4c9a-a01b-bec0c1be6806.jpg"}, {"id": "fabric-shaver", "name": "Rechargeable Fabric Shaver", "price": 2299, "tagline": "Shave the pills off your sweaters.", "bullets": ["Removes fuzz balls from sweaters and other knits", "Rechargeable, Type-C charging cable included", "Digital battery display; stops if the mesh cover comes off", "One blade head, purple", "Free US shipping \u00b7 usually 4\u20139 business days in transit, after processing (ships from China)"], "images": ["https://oss-cf.cjdropshipping.com/product/2026/12/21/06/afccef14-b587-46c1-a274-2f078bd56a21.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/21/06/cfb2bb47-e6e9-415a-9a3c-9a82f07d22b3.jpg", "https://cf.cjdropshipping.com/quick/product/5a87cc6d-69e1-4ee4-be85-3359ea18bdf7.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/21/06/8c048d7d-9851-435d-b3f5-cbb9b7402224.jpg", "https://cf.cjdropshipping.com/quick/product/4f488afb-26ac-4998-82f4-51775e82afb1.jpg", "https://cf.cjdropshipping.com/quick/product/cfe08aeb-16f5-4875-80b8-f79090404bec.jpg", "https://oss-cf.cjdropshipping.com/product/2026/12/21/06/5e655532-de0d-408d-bd61-8fb98b5907d1.jpg", "https://cf.cjdropshipping.com/quick/product/cd38ff22-564f-4699-b320-86f79641659a.jpg", "https://cf.cjdropshipping.com/quick/product/9821100d-fb05-466e-a5db-dc9d12931ca6.jpg"], "details": {"weight_g": "197.00-200.00", "material": "[\"Plastic\"]"}, "days": "4-9", "ship_from": "CN", "img": "https://oss-cf.cjdropshipping.com/product/2026/12/21/06/afccef14-b587-46c1-a274-2f078bd56a21.jpg"}],API="https://pinewood-checkout.localprofilecareco.workers.dev",BRAND={"name": "Pinewood Goods", "tagline": "Cozy things for cold months.", "accent": "#8F2D4A", "accent_light": "#F2A3B3", "accent_on": "both", "accent_note": "accent on cream/surface; accent_light on pine", "tint": "#F8ECEF", "voice": ["Name the winter annoyance first, then the fix", "Say what the item does and the price; no health or energy-saving promises", "Warm and short, like a neighbour's tip"], "use_words": ["cozy", "warm", "drafty", "cold floors", "dry air", "fix", "winter", "gift"], "avoid_words": ["miracle", "pain relief", "cuts your bill", "selling fast", "best-seller"], "hook_angles": ["The annoyance: cold air under the door", "Before/after: drafty doorway, blocked doorway", "Gift for someone who is always cold", "One room made cozier"], "hashtags": ["#cozyhome", "#winterhacks", "#cozyseason", "#winterhome", "#giftideas", "#pinewoodgoods"], "mark": "brand/mark.svg", "why": "Cold-weather buyers search for a specific annoyance (drafts, dry air, cold hands), so copy leads with it. Cranberry reads as winter and keeps Goods distinct from the ember (Local Profile Care) and teal (Episode Notes).", "researched": ["https://bobvila.com/articles/best-door-draft-stopper", "https://www.apartmenttherapy.com/stylish-products-to-stop-cold-drafts-at-home-238718", "https://www.realhomes.com/us/buying-guides/best-draft-stopper", "https://www.hgtv.com/shopping/news-and-trends/gifts-for-people-who-are-always-cold"], "logos": {"icon.svg": "brand/icon.svg", "icon-reverse.svg": "brand/icon-reverse.svg", "wordmark.svg": "brand/wordmark.svg", "wordmark-reverse.svg": "brand/wordmark-reverse.svg", "lockup.svg": "brand/lockup.svg", "lockup-reverse.svg": "brand/lockup-reverse.svg", "avatar-1080.png": "brand/avatar-1080.png"}, "updated": "2026-12-24"};
 const $=s=>document.querySelector(s),money=c=>"$"+(c/100).toFixed(2);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const byId=new Map(P.map(p=>[p.id,p]));
@@ -163,33 +212,99 @@ if(BRAND.accent)document.documentElement.style.setProperty("--a",BRAND.accent);
 if(BRAND.tint)document.documentElement.style.setProperty("--tint",BRAND.tint);
 if(BRAND.tagline)$("#tagline").textContent=BRAND.tagline;
 
-// Supplier images with ad text or logos: show only the product area (x y w h on a 600px square).
-// Keyed by file name, so a replaced photo falls back to the whole image.
-const CROP={
-  "57df0289-d151-4dec-b49f-9b9b49862f9e":"135 135 455 170",
-  "de17e81d-548b-4989-a100-dd153896a799":"365 50 170 495",
-  "9e593674-9a64-4c9a-a01b-bec0c1be6806":"0 80 530 310",
-  "afccef14-b587-46c1-a274-2f078bd56a21":"45 0 300 600"
+// Supplier galleries mix in other colours, multi-packs and ad text. Per product: [file name, crop "x y w h" on a 600px square].
+// shortcut: keyed by file name, so a product whose photos are all replaced shows every new photo until picked here.
+const PICK={
+"door-draft-stopper":[["2NAHZ694P39MG8YZ2QJRE22SZN","0 118 600 355"],["56RP638PH78J98KP9E1X7592BP","0 100 300 320"]],
+"windshield-snow-cover":[["57df0289-d151-4dec-b49f-9b9b49862f9e","135 75 455 225"],["ea93de56-fe85-4dfe-9fe8-5cad97364861","370 90 230 500"],["e469c136-bf49-40c4-a81d-88274bb42ffe","312 250 228 125"]],
+"pet-hair-roller":[["1617961882551"]],
+"motion-closet-light":[["de17e81d-548b-4989-a100-dd153896a799","365 50 170 495"],["de17e81d-548b-4989-a100-dd153896a799","30 345 265 230"]],
+"flower-humidifier":[["af2dafff-4050-45b5-bcca-60322e37d7d8"],["9a34fa86-a3aa-4a6e-9122-771a71e8d381"]],
+"window-seal-strip":[["9e593674-9a64-4c9a-a01b-bec0c1be6806","0 80 530 310"]],
+"fabric-shaver":[["cfe08aeb-16f5-4875-80b8-f79090404bec"],["afccef14-b587-46c1-a274-2f078bd56a21","45 0 300 600"]]
 };
-function photo(p,fit="meet",eager){
-  if(!p.img)return "";
-  const src=/^https:\/\/[^/]*cjdropshipping\.com\//.test(p.img)?p.img+"?x-oss-process=image/resize,w_800/quality,q_80":p.img;
-  const box=CROP[p.img.split("/").pop().replace(/\.\w+$/,"")];
-  const image=`<image href="${esc(src)}" width="600" height="600"${eager?' fetchpriority="high"':""}/>`;
-  if(!box)return `<svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid ${fit}" role="img" aria-label="${esc(p.name)}">${image}</svg>`;
-  const [x,y,w,h]=box.split(" ");
-  return `<svg viewBox="${box}" role="img" aria-label="${esc(p.name)}"><svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${box}">${image}</svg></svg>`;
+const stem=u=>u.split("/").pop().replace(/\.\w+$/,"");
+const src=u=>/^https:\/\/[^/]*cjdropshipping\.com\//.test(u)?u+"?x-oss-process=image/resize,w_1000/quality,q_80":u;
+function shots(p){
+  const all=p.images&&p.images.length?p.images:[p.img].filter(Boolean);
+  const got=(PICK[p.id]||[]).map(([f,box])=>{const u=all.find(x=>stem(x)===f);return u&&{u,box}}).filter(Boolean);
+  return got.length?got:all.map(u=>({u}));
 }
+function photo(p,i=0){
+  const s=shots(p)[i];if(!s)return "";
+  const label=esc(p.name)+(i?", photo "+(i+1):"");
+  const image=`<image href="${esc(src(s.u))}" width="600" height="600"/>`;
+  if(!s.box)return `<svg class="ph" viewBox="0 0 600 600" role="img" aria-label="${label}">${image}</svg>`;
+  const [x,y,w,h]=s.box.split(" ");
+  return `<svg class="ph" viewBox="${s.box}" role="img" aria-label="${label}"><svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${s.box}">${image}</svg></svg>`;
+}
+const shipLine=p=>p.bullets.find(b=>/^free us shipping/i.test(b))||("Free US shipping"+(p.days?` · usually ${String(p.days).replace("-","–")} business days`:""));
+const addBtn=(p,cls="")=>`<button class="btn${cls}" data-add="${esc(p.id)}" aria-label="Add ${esc(p.name)} to cart">Add to cart</button>`;
+const card=(p,feature,anchor)=>`<article class="card${feature?" feature":""}"${anchor?` id="${esc(p.id)}"`:""}><a href="#/p/${esc(p.id)}"><div class="frame">${photo(p)}</div><div class="info"><h3>${esc(p.name)}</h3><p class="tag">${esc(p.tagline)}</p><p class="price">${money(p.price)}</p><p class="ship">${esc(shipLine(p))}</p></div></a>${addBtn(p,feature?"":" ghost")}</article>`;
 
-$("#items").innerHTML=P.map((p,i)=>{
-  const ship=p.bullets.find(b=>/^free us shipping/i.test(b))||"Free US shipping";
-  const more=p.bullets.filter(b=>b!==ship);
-  return `<article class="card${i?"":" feature"}"><div class="pic">${photo(p)}</div><div class="info"><h3>${esc(p.name)}</h3><p class="tag">${esc(p.tagline)}</p><p class="price">${money(p.price)}</p><p class="ship">${esc(ship)}</p>${more.length?`<details class="more"><summary>Details</summary><ul>${more.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></details>`:""}<button class="btn" data-add="${esc(p.id)}" aria-label="Add ${esc(p.name)} to cart">Add to cart</button></div></article>`;
-}).join("")||"<p>Nothing is for sale right now. Check back soon.</p>";
+$("#items").innerHTML=P.map((p,i)=>card(p,!i,true)).join("")||"<p>Nothing is for sale right now. Check back soon.</p>";
+const tiles=["fabric-shaver","flower-humidifier"].map(id=>byId.get(id)).filter(Boolean);
+$("#tiles").innerHTML=(tiles.length===2?tiles:P.slice(0,2)).map(p=>`<a href="#/p/${esc(p.id)}"><div class="frame">${photo(p)}</div>${esc(p.name)} · ${money(p.price)}</a>`).join("");
 
-const star=byId.get("flower-humidifier")||P.find(p=>p.img);
-if(star&&star.img)$("#hero").insertAdjacentHTML("beforeend",`<figure>${photo(star,"slice",true)}<figcaption>${esc(star.name)} · ${money(star.price)}</figcaption></figure>`);
-else $("#hero").classList.add("solo");
+/* routes: #/p/<id> or #<id> = product page, anything else = home */
+const home=$("#home"),page=$("#product"),baseTitle=document.title;
+let current,qty=1,homeY=0,watcher,zi=0;
+history.scrollRestoration="manual";
+function meta(title,img){document.title=title;$('meta[property="og:title"]').content=title;$('meta[property="og:image"]').content=img}
+function details(p){
+  let m=p.details&&p.details.material;
+  try{m=[].concat(JSON.parse(m)).join(", ")}catch(e){}
+  return m?`<details><summary>Details</summary><div><dl><dt>Material</dt><dd>${esc(m)}</dd></dl></div></details>`:"";
+}
+function productHTML(p){
+  const n=shots(p).length,id=esc(p.id);
+  const more=[1,2,3].map(k=>P[(P.indexOf(p)+k)%P.length]).filter((x,i,a)=>x!==p&&a.indexOf(x)===i);
+  return `<div class="w"><p class="crumb"><a href="#shop">← All products</a></p><div class="pdp">
+<div class="gal"><div class="track" id="track">${shots(p).map((_,i)=>`<button class="frame" data-open="${i}" aria-label="Enlarge photo ${i+1} of ${n}">${photo(p,i)}</button>`).join("")}</div>
+${n>1?`<span class="count" id="pos">1 / ${n}</span><div class="thumbs">${shots(p).map((_,i)=>`<button class="frame" data-thumb="${i}" aria-current="${!i}" aria-label="Show photo ${i+1}">${photo(p,i)}</button>`).join("")}</div>`:""}</div>
+<div class="buy"><h1 tabindex="-1">${esc(p.name)}</h1><p class="tag">${esc(p.tagline)}</p><p class="price">${money(p.price)}</p>
+<div class="row" id="buyrow"><div class="step" role="group" aria-label="Quantity"><button data-q="-1" aria-label="Decrease quantity" disabled>−</button><output id="qty">1</output><button data-q="1" aria-label="Increase quantity">+</button></div>${addBtn(p)}</div>
+<ul class="assure"><li>${esc(shipLine(p))}</li><li>30-day returns on unused items</li><li>Secure card checkout by Stripe</li></ul>
+<ul class="bul">${p.bullets.filter(b=>!/^free us shipping/i.test(b)).map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
+<div class="acc">${details(p)}<details><summary>Shipping &amp; returns</summary><div><p>${esc(shipLine(p))}. US addresses only; delivery dates aren’t guaranteed.</p><p>30-day returns on unused items. <a href="legal/refund.html">Read the returns policy</a>.</p></div></details></div></div></div>
+<section class="block"><div class="head"><h2>You might also like</h2></div><div class="grid">${more.map(x=>card(x)).join("")}</div></section></div>
+<div class="sticky" id="sticky" hidden><b>${money(p.price)}</b><button class="btn" data-add="${id}">Add to cart</button></div>`;
+}
+function setSlide(i){
+  if(!$("#pos"))return;
+  $("#pos").textContent=`${i+1} / ${shots(current).length}`;
+  page.querySelectorAll("[data-thumb]").forEach((t,k)=>t.setAttribute("aria-current",k===i));
+}
+function route(first){
+  const h=decodeURIComponentSafe(location.hash.slice(1)),p=byId.get(h.replace(/^\/p\//,""));
+  if(watcher)watcher.disconnect();
+  document.querySelectorAll("dialog[open]").forEach(d=>d.close());
+  if(p){
+    if(!home.hidden&&!first)homeY=scrollY;
+    current=p;qty=1;home.hidden=true;page.hidden=false;page.innerHTML=productHTML(p);
+    meta(`${p.name} · Pinewood Goods`,shots(p)[0]?shots(p)[0].u:"");
+    scrollTo(0,0);
+    if(!first)page.querySelector("h1").focus({preventScroll:true});
+    const t=$("#track");t.onscroll=()=>setSlide(Math.round(t.scrollLeft/t.clientWidth));
+    watcher=new IntersectionObserver(([e])=>{$("#sticky").hidden=e.isIntersecting||e.boundingClientRect.top>0});
+    watcher.observe($("#buyrow"));
+  }else{
+    const back=home.hidden;
+    home.hidden=false;page.hidden=true;page.innerHTML="";meta(baseTitle,"");
+    const el=/^[\w-]+$/.test(h)&&document.getElementById(h);
+    if(el)el.scrollIntoView();else if(back)scrollTo(0,homeY);else if(!first)scrollTo(0,0);
+  }
+}
+function decodeURIComponentSafe(s){try{return decodeURIComponent(s)}catch(e){return s}}
+// #<id> from the link-in-bio page and videos: open the product and highlight it
+addEventListener("hashchange",()=>route());
+
+function zoom(i){
+  const n=shots(current).length;zi=(i+n)%n;
+  $("#zoomed").innerHTML=photo(current,zi);
+  document.querySelectorAll("[data-z]").forEach(b=>b.hidden=n<2);
+  if(!$("#zoom").open)$("#zoom").showModal();
+}
 
 let cart={};
 try{cart=JSON.parse(localStorage.getItem("cart"))||{}}catch(e){}
@@ -201,7 +316,7 @@ function render(){
     if(!p||q<1){delete cart[id];continue}
     cart[id]=q;total+=p.price*q;count+=q;
     const n=esc(p.name),i=esc(id);
-    html+=`<div class="line">${photo(p)||"<span></span>"}<div><h3>${n}</h3><div class="q"><button data-id="${i}" data-n="-1" aria-label="One fewer ${n}">−</button><span>${q}</span><button data-id="${i}" data-n="1" aria-label="One more ${n}"${q>9?" disabled":""}>+</button><button class="plain" data-id="${i}" data-n="-10" aria-label="Remove ${n}">Remove</button></div></div><b>${money(p.price*q)}</b></div>`;
+    html+=`<div class="line"><div class="frame">${photo(p)}</div><div><h3><a href="#/p/${i}">${n}</a></h3><div class="q"><button data-id="${i}" data-n="-1" aria-label="One fewer ${n}">−</button><span>${q}</span><button data-id="${i}" data-n="1" aria-label="One more ${n}"${q>9?" disabled":""}>+</button><button class="plain" data-id="${i}" data-n="-10" aria-label="Remove ${n}">Remove</button></div></div><b>${money(p.price*q)}</b></div>`;
   }
   $("#lines").innerHTML=html||'<div class="empty"><p>Your cart is empty.</p><button class="plain" data-close>Keep shopping</button></div>';
   $("#total").textContent=money(total);$("#count").textContent=count;
@@ -210,15 +325,26 @@ function render(){
 }
 const drawer=$("#drawer");
 document.addEventListener("click",e=>{
-  if(e.target===drawer)drawer.close(); // backdrop
+  if(e.target.tagName==="DIALOG")e.target.close(); // backdrop
   const b=e.target.closest("button");if(!b)return;
-  if(b.dataset.add){cart[b.dataset.add]=Math.min(10,(cart[b.dataset.add]||0)+1);save();drawer.showModal()}
-  if(b.dataset.n){
-    cart[b.dataset.id]+=Number(b.dataset.n);save();
-    // re-rendering drops focus; put it back on the same control
-    ([...document.querySelectorAll("#lines button")].find(x=>!x.disabled&&x.dataset.id===b.dataset.id&&x.dataset.n===b.dataset.n)||$("#close")).focus();
+  const d=b.dataset;
+  if(d.add){
+    const n=b.closest("#product .buy, #sticky")?qty:1;
+    cart[d.add]=Math.min(10,(parseInt(cart[d.add])||0)+n);save();drawer.showModal();
   }
-  if("close" in b.dataset||b.id==="close")drawer.close();
+  if(d.n){
+    cart[d.id]+=Number(d.n);save();
+    // re-rendering drops focus; put it back on the same control
+    ([...document.querySelectorAll("#lines button")].find(x=>!x.disabled&&x.dataset.id===d.id&&x.dataset.n===d.n)||drawer.querySelector("[data-close]")).focus();
+  }
+  if(d.q){
+    qty=Math.max(1,Math.min(10,qty+Number(d.q)));$("#qty").textContent=qty;
+    page.querySelector('[data-q="-1"]').disabled=qty<2;page.querySelector('[data-q="1"]').disabled=qty>9;
+  }
+  if(d.thumb){const t=$("#track");t.scrollTo({left:t.clientWidth*d.thumb});setSlide(Number(d.thumb))}
+  if(d.open)zoom(Number(d.open));
+  if(d.z)zoom(zi+Number(d.z));
+  if("close" in d)b.closest("dialog").close();
 });
 $("#cartbtn").onclick=()=>drawer.showModal();
 $("#checkout").onclick=async()=>{
@@ -233,6 +359,9 @@ $("#checkout").onclick=async()=>{
 addEventListener("pageshow",e=>{if(e.persisted)render()});
 if(new URLSearchParams(location.search).get("paid")==="1"){cart={};save();$("#paid").hidden=false}
 render();
+route(true);
+const linked=location.hash.slice(1);
+if(byId.has(linked))$("#product .buy").classList.add("flash");
 </script>
 </body>
 </html>
