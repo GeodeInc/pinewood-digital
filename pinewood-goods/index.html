@@ -32,7 +32,7 @@ header img{height:42px}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;padding-top:32px;padding-bottom:72px}
 .hero p{font-size:21px;max-width:24em;margin:0 0 28px}
 .hero figure{margin:0}
-.hero figure img{width:100%;aspect-ratio:1;object-fit:cover}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff}
 figcaption{font-size:14px;color:var(--mute);padding-top:10px}
 .solo{grid-template-columns:1fr}
 .trust{border-block:1px solid var(--line)}
@@ -40,8 +40,8 @@ figcaption{font-size:14px;color:var(--mute);padding-top:10px}
 section.block{padding-top:88px}
 .item{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
 .item:nth-child(even) .pic{order:2}
-.pic{background:var(--tint)}
-.pic img{width:100%;aspect-ratio:1;object-fit:contain}
+.pic{background:#fff}
+.pic img{width:100%;aspect-ratio:4/3;object-fit:contain}
 .item ul{padding-left:18px;margin:16px 0 24px;color:var(--mute)}
 .price{font:500 34px var(--serif);margin:0 0 16px}
 .story{background:var(--tint);margin-top:88px;padding:72px 0}
